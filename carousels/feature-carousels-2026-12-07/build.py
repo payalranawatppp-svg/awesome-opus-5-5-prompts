@@ -423,8 +423,9 @@ if __name__ == '__main__':
         if only and not any(name.startswith(o) for o in only):
             pdfs.append(os.path.join(HERE, f'ToothReferral-Carousel-{name}.pdf')); continue
         pdfs.append(B.render(name, theme, topic, slides))
-    z = os.path.join(HERE, 'ToothReferral-10-Feature-Carousels.zip')
-    with zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED) as zf:
-        for p in pdfs:
-            if os.path.exists(p): zf.write(p, os.path.basename(p))
-    print('zip', round(os.path.getsize(z) / 1e6, 1), 'MB')
+    for part, chunk in [('1-of-2', pdfs[:5]), ('2-of-2', pdfs[5:])]:  # two zips, each under 30 MB
+        z = os.path.join(HERE, f'ToothReferral-Feature-Carousels-Part-{part}.zip')
+        with zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED) as zf:
+            for p in chunk:
+                if os.path.exists(p): zf.write(p, os.path.basename(p))
+        print(os.path.basename(z), round(os.path.getsize(z) / 1e6, 1), 'MB')
