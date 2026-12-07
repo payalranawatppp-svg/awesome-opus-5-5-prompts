@@ -88,7 +88,7 @@ def html():
 <div class="c a"><div class="n">Cold calling</div><div class="d">Alveena</div><div class="v">{m(CALLING)}<small> /mo</small></div></div>
 <div class="c s"><div class="n">Aircall</div><div class="d">Calling software</div><div class="v">{m(AIRCALL)}<small> /mo</small></div></div>
 <div class="c b"><div class="n">Cold LinkedIn DMs</div><div class="d">Suchitra's account</div><div class="v">{m(LINKEDIN)}<small> /mo</small></div></div>
-<div class="c x"><div class="n">Nitesh</div><div class="d">Shared across both channels</div><div class="v">{m(NITESH)}<small> /mo</small></div></div>
+<div class="c x"><div class="n">Nitesh</div><div class="d">Managing both channels</div><div class="v">{m(NITESH)}<small> /mo</small></div></div>
 </div>
 <div class="bar">
 <div style="width:{pct(CALLING)}%;background:#0f8a7e">Cold calling 45%</div>
@@ -108,7 +108,7 @@ def html():
 <div class="step"><b>2. Accepted</b>Only accepted connections can be messaged.</div><div class="ar">›</div>
 <div class="step"><b>3. Send the DM</b>A short, problem-first message to each new connection.</div><div class="ar">›</div>
 <div class="step goal"><b>4. Result (CTA)</b>Free-trial sign-up.</div></div>
-<div class="base"><div class="ni"><b>Nitesh ({m(NITESH)}):</b> one shared cost that supports both channels.</div>
+<div class="base"><div class="ni"><b>Nitesh ({m(NITESH)}):</b> manages both channels: plans the outreach, guides Alveena and Suchitra's account, and tracks the results.</div>
 <div class="ac"><b>Aircall ({m(AIRCALL)}):</b> the phone system for the calling channel only.</div></div>
 </div>
 <div class="kick">3 · What to track each month</div>
@@ -125,7 +125,7 @@ def html():
 <tr><td><span class="dot" style="background:#0f8a7e"></span>Cold calling</td><td>Alveena</td><td>50–60 researched calls a day. Goal: a sale or a free-trial sign-up.</td><td class="r">{m(CALLING)}</td></tr>
 <tr><td><span class="dot" style="background:#f0a51c"></span>Aircall</td><td>Software</td><td>The phone system used to make the calls.</td><td class="r">{m(AIRCALL)}</td></tr>
 <tr><td><span class="dot" style="background:#3b6fd8"></span>Cold LinkedIn DMs</td><td>Suchitra's account</td><td>Connection requests, then a DM to everyone who accepts. CTA: free-trial sign-up.</td><td class="r">{m(LINKEDIN)}</td></tr>
-<tr><td><span class="dot" style="background:#7a5cd6"></span>Nitesh</td><td>Shared</td><td>Shared cost across both channels.</td><td class="r">{m(NITESH)}</td></tr>
+<tr><td><span class="dot" style="background:#7a5cd6"></span>Nitesh</td><td>Manager</td><td>Manages the cold calling and LinkedIn DM work: planning, guiding the team and tracking results.</td><td class="r">{m(NITESH)}</td></tr>
 <tr class="t"><td colspan="3">Total</td><td class="r">{m(TOTAL)}</td></tr>
 </table>
 
@@ -140,7 +140,7 @@ def html():
 <ul style="margin-top:6px"><li>The number of DMs depends on how many connection requests are accepted.</li>
 <li>Cost per DM = $100 ÷ DMs sent that month (more accepted connections = cheaper per DM).</li></ul></div>
 </div>
-<p class="note">Nitesh ({m(NITESH)}) is shared, so it is not split between the two channels above.</p>
+<p class="note">Nitesh ({m(NITESH)}) is the management cost for both channels, so it is not split between them above.</p>
 
 <p class="note">Assumption: {DAYS} working days a month. All figures are monthly, in US dollars.</p>
 <div class="ft"><span>ToothReferral · Outreach cost sheet</span><span>2 / 2</span></div></section>"""
