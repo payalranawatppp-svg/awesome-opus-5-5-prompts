@@ -48,3 +48,4 @@ reel/public/footage/ms-cut.mp4
 tools/earshot/.cache/
 tools/earshot/**/__pycache__/
 tools/earshot/*.egg-info/
+__pycache__/
