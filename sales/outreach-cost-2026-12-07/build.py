@@ -142,17 +142,6 @@ def html():
 </div>
 <p class="note">Nitesh ({m(NITESH)}) is shared, so it is not split between the two channels above.</p>
 
-<div class="kick">6 · What it takes to pay for itself</div>
-<div class="box">
-<p style="color:#13233a;margin-bottom:8px">Each new customer pays ToothReferral every month. To cover the {m(TOTAL)} monthly cost:</p>
-<table>
-<tr><th>If new customers choose</th><th class="r">Price</th><th class="r">Customers to cover {m(TOTAL)}</th></tr>
-<tr><td>Solo Office (1 office)</td><td class="r">$150 / month</td><td class="r"><b>7</b></td></tr>
-<tr><td>Pro (2 offices)</td><td class="r">$200 / month</td><td class="r"><b>5</b></td></tr>
-<tr><td>Enterprise (3+ offices)</td><td class="r">from $350 / month</td><td class="r"><b>3</b></td></tr>
-</table>
-<p class="note">Customers keep paying after the first month, so every customer won adds to the monthly revenue going forward. A free-trial sign-up counts once it becomes a paying customer.</p></div>
-
 <p class="note">Assumption: {DAYS} working days a month. All figures are monthly, in US dollars.</p>
 <div class="ft"><span>ToothReferral · Outreach cost sheet</span><span>2 / 2</span></div></section>"""
     return f"<!doctype html><html><head><meta charset=utf-8><style>{CSS}</style></head><body>{p1}{p2}</body></html>"
