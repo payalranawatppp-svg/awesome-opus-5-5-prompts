@@ -362,8 +362,8 @@ def render(name, theme, topic, slides):
     prev = os.path.join(HERE, 'preview'); os.makedirs(prev, exist_ok=True)
     jpgs = []
     for i, p in enumerate(paths, 1):
-        j = os.path.join(prev, f'{name[:1]}-{i:02d}.jpg')
-        Image.open(p.replace('.html', '.png')).convert('RGB').save(j, quality=90, subsampling=0, optimize=True); jpgs.append(j)
+        j = os.path.join(prev, f'{name.split("-")[0]}-{i:02d}.jpg')
+        Image.open(p.replace('.html', '.png')).convert('RGB').save(j, quality=88, subsampling=0, optimize=True); jpgs.append(j)
     pdf = os.path.join(HERE, f'ToothReferral-Carousel-{name}.pdf')
     open(pdf, 'wb').write(img2pdf.convert(jpgs, layout_fun=img2pdf.get_layout_fun((1080, 1350))))
     for i, r in enumerate(rep, 1):
